@@ -46,11 +46,11 @@ Both VMs are connected and can communicate using ping.
 ---
 
 ## 📷 Screenshots
-(Add VirtualBox screenshots, network settings, and terminal outputs.)
 ![nmap 1](https://github.com/user-attachments/assets/fc04c0bb-bc8d-4366-8ac2-b4f96ba961e2)
 
 ---![Ubuntu networ<img width="1920" height="1080" alt="VB Kali" src="https://github.com/user-attachments/assets/9c5285ac-9fa6-4f28-ba12-d89a2aeaddaf" />
-<img width="1920" height="1080" alt="VB Kali" src="https://github.com/user-attachments/assets/84b03153-96ac-47eb-b8ba-1f37ac244e92" />
+
+![Ubuntu network setting](https://github.com/user-attachments/assets/5723b836-10e5-40f8-8bfa-5d78b544bc7e)
 
 
 
